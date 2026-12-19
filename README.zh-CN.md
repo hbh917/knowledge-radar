@@ -1,5 +1,7 @@
 # Knowledge Radar · 知识雷达
 
+[![License MIT](https://img.shields.io/badge/License-MIT-22863a)](LICENSE) [![Latest release](https://img.shields.io/github/v/release/hbh917/knowledge-radar)](https://github.com/hbh917/knowledge-radar/releases/latest) [![Agent Skills](https://img.shields.io/badge/Agent-Skills-e67e22)](SKILL.md)
+
 **在做项目时，发现那些你希望自己早点知道的知识。**
 
 [English](README.md) · [核心规则](SKILL.md) · [测试方法](evals/README.md)
