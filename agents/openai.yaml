@@ -1,0 +1,4 @@
+interface:
+  display_name: "Knowledge Radar"
+  short_description: "Discover useful concepts, tools, and next steps as you learn"
+  default_prompt: "Use $knowledge-radar to identify a useful concept I may have missed, verify uncertain claims, and suggest one practical next step in my preferred language."
