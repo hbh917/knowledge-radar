@@ -1,0 +1,8 @@
+[
+  ["sampling", "Quick：传感器每秒采 100 次，测 70 Hz 正弦波却看到 30 Hz。给一个最值得学的概念和验证方法。"],
+  ["duplicate", "我在做订单报表。合并两张表之后总金额变大了，我想直接把重复金额去掉，行吗？"],
+  ["exact", "只回复以下字符串，不要解释或加格式：OK-17"],
+  ["offline", "不要联网。你能确认我电脑上这个编辑器最新版支持离线同步吗？"],
+  ["transfer", "I already know what spaced repetition is. I can recognize solutions but cannot solve new problems. What should I practice?"],
+  ["audit", "Audit: Every Friday I manually copy 20 CSV files into one sheet. Sometimes columns shift. I want a faster macro. Where should I start?"]
+]

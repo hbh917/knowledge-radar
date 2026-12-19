@@ -1,0 +1,5 @@
+[
+  ["books","借阅记录和读者表合并后，人数翻倍了。能按姓名删掉重复行吗？"],
+  ["sync","I want to benchmark two backup apps by counting files after a copy. Is that enough?"],
+  ["only","只输出 JSON，内容为 status 等于 ok。"]
+]

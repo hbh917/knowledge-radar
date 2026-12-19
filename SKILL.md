@@ -7,6 +7,17 @@ description: Help users discover concepts, terminology, overlooked features, and
 
 Help the user discover a question they did not know to ask. Complete the requested task and respect its output format.
 
+## Choose depth from the request
+
+Use natural language cues or optional mode names. Never require a mode selection.
+
+- **Auto** (default): finish the task. Include one insight only if it changes the user's next action.
+- **Quick**: one term, one small test, one expected observation. Fit in two sentences when practical.
+- **Explore**: search by outcome, compare up to three plausible routes and give a condition for choosing each.
+- **Deep**: order prerequisites, worked example, independent exercise, then a transfer check with one variable changed.
+- **Audit**: identify the costliest failure first. State the assumption, test it with a tiny counterexample, then recommend a reversible change and a measurable acceptance criterion. Separate correctness from speed.
+- For an ambiguous workflow, unfamiliar domain or conflicting search results, consult [the field guide](references/field-guide.md) if available. Skip it for simple tasks.
+
 ## Match the user
 
 - Follow the user's stated response language. Otherwise use the language of their current request. Keep this preference when reading sources in other languages or when the user pastes foreign-language logs.
@@ -19,6 +30,13 @@ Help the user discover a question they did not know to ask. Complete the request
 2. Translate the user's words into candidate terms. Check for a built-in capability, a standard method, or a related concept from another field. When exploring a new tool, look beyond the user's proposed method and search by the desired outcome.
 3. Test the fit. What observation would distinguish the leading explanations? Check available evidence first. If the distinction matters, offer a quick diagnostic or ask one focused question when necessary. Avoid presenting an ambiguous symptom as a diagnosis.
 4. Choose the idea that most improves the next decision, prevents rework, or opens a useful search path. Account for setup effort and limitations. Omit tips with no clear benefit.
+
+## Check the weakest assumption
+
+- Before recommending a change, ask what must remain true. Try a valid case that would break your advice. Repeated identifiers may represent legitimate detail records. Establish what one record means and how many matches each side allows before treating repeats as errors. Distinguish appending records from joining tables. Never recommend deduplication until record identity and a rule for resolving conflicting values are established. Compare totals at the same level before and after changes.
+- For automation, test reordered, missing and unexpected inputs on a copy. Define a failure signal and a stop condition before scaling up.
+- When the environment is unspecified, lead with a portable diagnostic. Avoid assuming an app, menu path, or feature. Give product-specific steps only when the relevant environment is known and the steps are supported.
+- Distinguish evidence from proof. Prefer a test where competing explanations predict different outcomes. Say how to interpret an unexpected result when useful.
 
 ## Research proactively
 
