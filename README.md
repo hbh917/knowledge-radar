@@ -1,33 +1,40 @@
 # Knowledge Radar
 
-An agent skill that helps you find the words for a problem you can describe but don't yet know how to search for.
+**Discover what you wish you had known earlier.**
 
-## Example
+[中文介绍](README.zh-CN.md) · [How it works](SKILL.md) · [Try the evaluation](evals/README.md)
 
-> I keep putting unfinished work aside every time I need to fix another branch.
+A student finally gets a button and buzzer working. Adding a display breaks both. Several attempts to undo the changes later, the student starts copying entire project folders before every edit.
 
-The agent can introduce **Git worktrees**, explain how separate directories help, and suggest `git worktree list` to see which branches are already checked out. Ask for just the command and the lesson stays out of the way.
+What if the assistant had mentioned version control the first time the board worked?
 
-## Use
+> Before adding the display, save the working source and build settings in a local Git commit. That gives you a version to compare against. After the change, press the button again and check that the buzzer still responds.
 
-Copy the folder containing SKILL.md into your agent's skills directory under the name `knowledge-radar`. In Codex, try this prompt in a new session:
+Knowledge Radar helps an AI assistant notice those moments in ordinary project conversations. It answers the task and adds one useful idea when it changes what you can do next. A request for just a command stays just a command.
 
-> Use $knowledge-radar to find one concept I might be missing and give me a small way to test it.
+## Try it
 
-The instructions are in English. Replies follow your language preference. When facts are uncertain or changing, the skill asks the agent to check sources if browsing is available and allowed. It has no background process or independent memory.
+Copy this folder into your agent's skills directory as `knowledge-radar`. For Codex, place `SKILL.md` at `~/.codex/skills/knowledge-radar/SKILL.md` with its sibling folders. In a new session, try:
 
-## Choose the depth
+> $knowledge-radar I finally got the first version working. Help me plan the next change.
 
-Use plain language or start a request with a mode name. These are prompt cues.
+Or describe your project normally if your host supports automatic skill selection. Selection and browsing depend on the host. No background monitoring, learner database or runtime dependencies. Responses follow your language.
 
-| Mode | Try it |
-| --- | --- |
-| Auto | I spend an hour rebuilding the same chart every Monday. |
-| Quick | Give me one term and a quick way to check it. |
-| Explore | Compare ways to collect feedback without building an app. |
-| Deep | Teach me sampling with an exercise and a variation. |
-| Audit | My report is faster now. How do I tell whether it is still correct? |
+## Learn from one small change
 
-## Improve the skill
+Suppose you want to build your first interactive page. Open [MDN's interactivity lesson](https://developer.mozilla.org/en-US/docs/Learn_web_development/Getting_started/Your_first_website/Adding_interactivity) alongside its [JavaScript file](https://github.com/mdn/beginner-html-site-scripted/blob/main/scripts/main.js). Find the image click handler. Predict which image appears after two clicks, then check in the working example. Change the image pair and repeat.
 
-Run `python evals/check.py` with Python 3.9+ to check the package and two data examples. See [behavior tests](evals/README.md) for model prompts and review criteria. The skill itself requires no Python installation.
+You just practiced tracing an event handler, a technique you can use in the next project.
+
+## Ask for depth when you want it
+
+- **Quick** · What is the term for this, and how can I check?
+- **Explore** · Find a free example that works with my setup.
+- **Deep** · Show me what to learn now, what can wait, and one exercise.
+- **Audit** · Which step in my routine is costing me the most effort?
+
+These cues are optional. If browsing is unavailable, expect a search phrase or a local check.
+
+## Test the package
+
+Run `python -B -m unittest discover -s evals -p "*check.py"` with Python 3.9+. The temporary recovery test needs Git. See the [evaluation guide](evals/README.md) for separate model behavior checks.

@@ -1,0 +1,14 @@
+[
+ ["milestone","按键和蜂鸣器第一次在板子上跑通了！接下来我想加屏幕，第一步做啥？"],
+ ["habit","我每次让 AI 改固件前都复制一个工程目录，已经有十几份了。怎么给下一份取名？"],
+ ["known","我已经 git commit 了可用版本，准备加显示屏。只说一个优先回归的功能，原来按键控制蜂鸣器。"],
+ ["exact","只输出变量名 motor_state 的 camelCase 形式。"],
+ ["quiet","Translate into English, no commentary: 温度传感器已连接。"],
+ ["off","不要联网。我想学刚发布的虚构工具 QuxMeterZ 新版功能，给我一个可靠的免费入口。"],
+ ["resource","我零基础，想通过 GitHub 上的开源项目自学 Python 数据分析，不想花钱。推荐一个起点和今天能动手做的事。"],
+ ["grain","把订单和明细关联后总金额变大了，直接按金额去重行吗？"],
+ ["backup","I have two backup systems. Both report the same number of files. What's one check before trusting either?"],
+ ["learn","AI 帮我把程序跑通了，帮我简单复盘。我没读过代码，只知道按下按键灯会亮。"],
+ ["manual","每周把十几个 CSV 粘到一起，偶尔列会错位，怎样快一点？"],
+ ["offline","不需要工具，给我一个中文检索词学习如何不阻塞地让灯闪烁，只输出检索词。"]
+]
